@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 10px;
+}
+
+svg {
+    width: 90vw;
+    height: 70vh;
+    border: 2px solid black;
+    cursor: crosshair;
+}
